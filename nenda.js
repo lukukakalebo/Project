@@ -1,2 +1,2 @@
-console.log('naenda version 2');
-console.log('wapi version 2');
+console.log('naenda version 3');
+console.log('wapi version 3');

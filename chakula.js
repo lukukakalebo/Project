@@ -1,2 +1,2 @@
-console.log('kitamu version 2');
-console.log('maziwa version 2');
+console.log('kitamu version 3');
+console.log('maziwa version 3');
